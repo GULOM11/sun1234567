@@ -1,0 +1,25 @@
+newmtl skin
+Ka 1 1 1
+Kd 1 1 1
+map_Kd ../../src/main/resources/assets/mrsun1234567/textures/entity/mrsun1234567/skin.png
+
+newmtl eyewhite
+Ka 1 1 1
+Kd 1 1 1
+map_Kd ../../src/main/resources/assets/mrsun1234567/textures/entity/mrsun1234567/eyewhite.png
+
+newmtl eyesmall
+Ka 1 1 1
+Kd 1 1 1
+map_Kd ../../src/main/resources/assets/mrsun1234567/textures/entity/mrsun1234567/eyesmall.png
+
+newmtl pupilbig
+Ka 1 1 1
+Kd 1 1 1
+map_Kd ../../src/main/resources/assets/mrsun1234567/textures/entity/mrsun1234567/pupilbig.png
+
+newmtl dark
+Ka 1 1 1
+Kd 1 1 1
+map_Kd ../../src/main/resources/assets/mrsun1234567/textures/entity/mrsun1234567/dark.png
+
